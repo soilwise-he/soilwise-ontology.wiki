@@ -146,12 +146,23 @@
 - time in filename
 - some UoM as column (Rate unit)
 
-### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0 
+### Replication Data for: “Phosphorus sorption and availability in an andosol after a decade of organic or mineral fertilizer applications: importance of pH and organic carbon modifications in soil as compared to phosphorus accumulation"
+`https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0` 
 **Evaluation:** 
 
 **Contents:**
-- Dataset
+- [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0#)
+  - Time given as offset to treatment (6y & 10y)
+  - readme with additional info on ObsProps (name, _procedure_, UoM) as prose, reference to "related paper" for details, incl. procedure
 - Metadata
+  - uses concepts from [AGRIS/CARIS](https://www.fao.org/4/u1808e/U1808E01.htm#TopOfPage), only reference to html doc, no concept links
+  - Generally fairly complete, but moch im prose
+
+**Structure:**
+- column for location (not given)
+- additional columns per ObsProp
+  - additional header row to indicate time offset from treatment
+
 
 ### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/TU9DRY&version=1.1 
 **Evaluation:** 
