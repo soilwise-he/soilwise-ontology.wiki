@@ -4,18 +4,25 @@ Where these concepts are stored is dependent on the file structure used for the 
 
 ## Spatial
 - Coordinate Reference System (CRS)
-- Coordinates pair
+- Coordinates pair (or geometry)
 - Accuracy (if available)
 - Depth (if available)
+- Feature of interest (crop, land (site), profile, layer)
 
 ## Measurements
 - Observed Property (ideally with URI)
 - Measurement Procedure (ideally with URI)
 - Unit of Measurement (UoM)
-- sampling date
+- Sampling date
 
 # Goal
-Provide recommendations for structure for a few basic file types
+Provide recommendations for structure for a few basic file types:
+- earth observation
+- soil maps (predicted data)
+- observation data:
+   - monitoring network (time series)
+   - field surveys for soil mapping
+   - (long term) field experiments 
 
 ## File Type 1
 Split of Spatial and Measurements
