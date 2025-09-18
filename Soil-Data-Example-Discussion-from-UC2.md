@@ -1,6 +1,9 @@
 # Measurements at 1 point, 1 date : 
+Greek monitoring
+
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN
 Evaluation: Poor, no spatial info, no procedural info
+
 Contents:
 - [Excel Data File](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/0PRNR4&version=1.0)
   - No spatial information
@@ -15,7 +18,10 @@ Contents:
 
 # Measurements at multiple points (x,y are there), 1 date : 
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/QN22CM 
+
+
 Evaluation: Poor, only relative spatial information, no real coordinates. UoM difficult as mixing in Property. Does include procedure
+
 Contents:
 - [Excel Data File](https://dataverse.cirad.fr/file.xhtml?fileId=27893&version=1.0#)
   - readme tab contains all columns with description, UoM and methodology
@@ -33,7 +39,10 @@ Contents:
 
 
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/PWM9WW 
+Cacao
+
 Evaluation: Good!
+
 Contents:
 - CIV_Cacao_sols Nguessan.txt - metadata
   - Contains ObsProp, UoM and method for all columns
@@ -41,9 +50,19 @@ Contents:
   - coordinates seem to be WGS84 (or related)
   - some values are colored (red or green), unclear what this means
 
-
-
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD 
+
+Finland Soil - same as Greek monitoring
+
+Evaluation: Poor, no spatial info, no procedural info
+
+Contents:
+- [dataset](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD)
+  - many values include "<", e.g. "< 1"
+- [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/USNIMD)
+  - administrative data full stop
+
+
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/UCYSYW 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/0HGDMA 
 
