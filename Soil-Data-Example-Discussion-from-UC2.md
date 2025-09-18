@@ -1,5 +1,15 @@
-Measurements at 1 point, 1 date : 
+# Measurements at 1 point, 1 date : 
 - https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN
+Contents:
+- [Excel Data File](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/0PRNR4&version=1.0)
+  - No spatial information
+  - Depth info in Excel
+  - Contains conversion factors for specific properties
+  - UoM as additional row under ObsProps
+  - No procedural information
+- [Metadata file](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/QJNQVN)
+  - Only administrative info, responsibles
+
 
 
 Measurements at multiple points (x,y are there), 1 date : 
