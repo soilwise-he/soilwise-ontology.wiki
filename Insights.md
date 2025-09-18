@@ -19,6 +19,13 @@ Examples:
 
 Maybe we can learn to parse this
 
+## Experimental vs. Monitoring
+Quite a lot of the datasets (those without spatial reference) are experimental, list treatments, impacts thereof. 
+
+These often don't include time, or if so relative to the treatment time.
+
+FoI information often a mix of Site, Field, Treatment...
+
 ## Vocabularies used
 ### AGRIS/CARIS Vocab
 Many datasets utilize concepts from [AGRIS/CARIS](https://www.fao.org/4/u1808e/U1808E01.htm#TopOfPage), only reference to html doc, no concept links
