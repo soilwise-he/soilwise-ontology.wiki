@@ -1,5 +1,6 @@
 # Measurements at 1 point, 1 date : 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN
+Evaluation: Poor, no spatial info, no procedural info
 Contents:
 - [Excel Data File](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/0PRNR4&version=1.0)
   - No spatial information
@@ -14,11 +15,13 @@ Contents:
 
 # Measurements at multiple points (x,y are there), 1 date : 
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/QN22CM 
+Evaluation: Poor, only relative spatial information, no real coordinates. UoM difficult as mixing in Property. Does include procedure
 Contents:
 - [Excel Data File](https://dataverse.cirad.fr/file.xhtml?fileId=27893&version=1.0#)
   - readme tab contains all columns with description, UoM and methodology
     - includes depth information for all locations
     - Site location is not provided in readme, only name of site "Itatinga Experimental Station, University of São Paulo"
+    - spatial information provided in m, but no information on the origin
     - issues with UoM as usually includes compound, should be shifted to ObsProp.
       - Not UoM "mg C g-1 soil DW h-1", ObsProp "Glucose-induced respiration rate"
       - Should be UoM "mg g-1 h-1", ObsProp "Glucose-induced respiration rate as C in soil DW"
@@ -30,6 +33,16 @@ Contents:
 
 
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/PWM9WW 
+Evaluation: Good!
+Contents:
+- CIV_Cacao_sols Nguessan.txt - metadata
+  - Contains ObsProp, UoM and method for all columns
+- CIV_Cacao_sols Nguessan.xlsx - data
+  - coordinates seem to be WGS84 (or related)
+  - some values are colored (red or green), unclear what this means
+
+
+
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/UCYSYW 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/0HGDMA 
