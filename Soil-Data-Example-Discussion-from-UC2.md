@@ -22,7 +22,7 @@
 ### Large variability of soil microbial diversity and functions in an over 20-year old Eucalyptus grandis plantation
 `https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/QN22CM `
 
-**Evaluation: **Poor, only relative spatial information, no real coordinates. UoM difficult as mixing in Property. Does include procedure
+**Evaluation:** Poor, only relative spatial information, no real coordinates. UoM difficult as mixing in Property. Does include procedure
 
 **Contents:**
 - [Excel Data File](https://dataverse.cirad.fr/file.xhtml?fileId=27893&version=1.0#)
@@ -43,7 +43,7 @@
 ### Dataset of soil and cacao leaf samples collected in all regions of Côte d'Ivoire
 `https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/PWM9WW `
 
-**Evaluation: **Good!
+**Evaluation:** Good!
 
 **Contents:**
 - CIV_Cacao_sols Nguessan.txt - metadata
@@ -56,7 +56,7 @@
 `https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD` 
 - same as Greek monitoring (eco2adapt)
 
-**Evaluation: **Poor, no spatial info, no procedural info
+**Evaluation:** Poor, no spatial info, no procedural info
 
 **Contents:**
 - [dataset](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD)
@@ -68,8 +68,9 @@
 ### Soil 4-m profile data
 `https://zenodo.org/records/14524990 `
 
-Evaluation: Poor, no spatial info, no procedural info
+**Evaluation:** Poor, no spatial info, no procedural info
 
+**Contents:**
 - [dataset](https://zenodo.org/records/14524990/files/data.xls?download=1)
   - no spatial information, only sample ID
   - ObsProps explained for first table, other tables without explaination
@@ -77,11 +78,12 @@ Evaluation: Poor, no spatial info, no procedural info
 
 
 ## Measurements at multiple points and multiple times (will we have this situation in the Mission Soil projects ? I can investigate during MS week the 5-6 nevember) : 
-### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ 
-Long term monitoring of near surface soil temperature i
+### Long term monitoring of near surface soil temperature in the french Alps part of ORCHAMP observatory
+`https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ `
 
-Evaluation: Excellent!!! Only issue is that some bits are nested in further files, some in french
+**Evaluation:** Excellent!!! Only issue is that some bits are nested in further files, some in french
 
+**Contents:**
 - [data](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ#)
   - additional metadata file in data, includes valuable information, e.g. CRS
     - links to further [metadata files](https://nextcloud.osug.fr/index.php/s/kKqTtPyRMXYQRS3), includes 
@@ -95,16 +97,86 @@ Evaluation: Excellent!!! Only issue is that some bits are nested in further file
 - [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/TVAHUQ)
   - mostly administrative, but does include keywords, more than others
 
+### Long term monitoring of near surface soil temperature in the french Alps
+`https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/JOZ1NA `
 
+**Evaluation:** Could be excellent if the data were actually provided
 
+**Contents:**
+- [Dataset](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/JOZ1NA#)
+  - Same additional information as "Long term monitoring of near surface soil temperature in the french Alps part of ORCHAMP observatory" above
+  - **Missing the actual datasets**
+- [Metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/JOZ1NA)
+  - Same as "Long term monitoring of near surface soil temperature in the french Alps part of ORCHAMP observatory" above
 
-### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/JOZ1NA 
 
 ## Measurements with no spatial and temporal information (located in the article probably): 
-### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/CUII08 
-### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/C7WTZB&version=2.0 
+### Replication Data for: "Phosphorus sorption capacity and availability along a toposequence of agricultural soils: distinct effects of soil type and decadal fertilizer applications"
+`https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/CUII08 `
+
+**Evaluation:** OK, much relevant information encoded in prose
+
+**Contents:**
+- [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/CUII08#)
+  - readme with additional info on ObsProps (name, procedure, UoM) as prose
+- [Metadata](https://dataverse.cirad.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.18167/DVN1/CUII08)
+  - basic administrative
+  - keywords from agrovoc
+  - procedural information in prose
+
+**Structure:**
+- column for location (not given)
+- additional columns per ObsProp
+- time in filename
+
+### Replication Data for: "Increased soil pH and dissolved organic matter after a decade of organic fertilizer application mitigates copper and zinc availability despite contamination"
+`https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/C7WTZB&version=2.0` 
+
+**Evaluation:** OK, same as "Replication Data for: "Phosphorus sorption..." above, only different is ObsProp groups
+
+**Contents:**
+- [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/C7WTZB&version=2.0#)
+- [Metadata](https://dataverse.cirad.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.18167/DVN1/C7WTZB)
+  -  uses concepts from [AGRIS/CARIS](https://www.fao.org/4/u1808e/U1808E01.htm#TopOfPage), only reference to html doc, no concept links
+
+**Structure:**
+- column for location (not given)
+- additional columns per ObsProp
+  - additional header row to indicate ObsProp groups
+- time in filename
+- some UoM as column (Rate unit)
+
 ### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0 
+**Evaluation:** 
+
+**Contents:**
+- Dataset
+- Metadata
+
 ### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/TU9DRY&version=1.1 
+**Evaluation:** 
+
+**Contents:**
+- Dataset
+- Metadata
+
 ### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/IJOA5J&version=2.1 
+**Evaluation:** 
+
+**Contents:**
+- Dataset
+- Metadata
+
 ### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DPAL0I&version=1.0 
+**Evaluation:** 
+
+**Contents:**
+- Dataset
+- Metadata
+
 ### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DPAL0I R
+**Evaluation:** 
+
+**Contents:**
+- Dataset
+- Metadata
