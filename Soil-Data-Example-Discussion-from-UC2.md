@@ -62,12 +62,16 @@ Contents:
 - [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/USNIMD)
   - administrative data full stop
 
-
-## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/UCYSYW 
-## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/0HGDMA 
-
 # Measurements at different times, at 1 point (no spatial info) : 
+Soil 4-m profile data
+
+Evaluation: Poor, no spatial info, no procedural info
 ## https://zenodo.org/records/14524990 
+- [dataset](https://zenodo.org/records/14524990/files/data.xls?download=1)
+  - no spatial information, only sample ID
+  - ObsProps explained for first table, other tables without explaination
+- No additional metadata provided
+
 
 # Measurements at multiple points and multiple times (will we have this situation in the Mission Soil projects ? I can investigate during MS week the 5-6 nevember) : 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ 
