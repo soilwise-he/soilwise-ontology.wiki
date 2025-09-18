@@ -16,6 +16,8 @@
   - Only administrative info, responsibles
 
 
+**Structure:**
+- classic CSV, columns for spatial, then ObsProp
 
 ## Measurements at multiple points (x,y are there), 1 date : 
 
@@ -39,6 +41,8 @@
   - in addition to administrative metadata, quite a bit of descriptive content. 
   - Includes keywords, partially even from AgroVoc.
 
+**Structure:**
+- Classic CSV
 
 ### Dataset of soil and cacao leaf samples collected in all regions of Côte d'Ivoire
 `https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/PWM9WW `
@@ -52,6 +56,12 @@
   - coordinates seem to be WGS84 (or related)
   - some values are colored (red or green), unclear what this means
 
+**Structure:**
+- Classic CSV (explained in accompanying txt file):
+  - first columns spatial (text and Lat/Lon)
+  - ObsProps
+
+
 ### Soil characteristics - Finland (eco2adapt)
 `https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD` 
 - same as Greek monitoring (eco2adapt)
@@ -63,6 +73,9 @@
   - many values include "<", e.g. "< 1"
 - [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/USNIMD)
   - administrative data full stop
+
+**Structure:**
+- classic CSV, columns for spatial, then ObsProp
 
 ## Measurements at different times, at 1 point (no spatial info) : 
 ### Soil 4-m profile data
@@ -76,6 +89,11 @@
   - ObsProps explained for first table, other tables without explaination
 - No additional metadata provided
 
+**Structure:**
+- first 2 tabs classic CSV: sample_id followed by diverse ObsProps (first table even has names for column headers in a further column)
+- 2nd 2 tabs are quite strange (fungal and bacterial data). Assumption:
+  - the first header row is sample_id (and "Taxonomy" at the end)
+  - each column contains "ASV" values for a different bacterium or fungus, indicated in the last column with the header "Taxonomy"
 
 ## Measurements at multiple points and multiple times (will we have this situation in the Mission Soil projects ? I can investigate during MS week the 5-6 nevember) : 
 ### Long term monitoring of near surface soil temperature in the french Alps part of ORCHAMP observatory
@@ -97,6 +115,11 @@
 - [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/TVAHUQ)
   - mostly administrative, but does include keywords, more than others
 
+**Structure:**
+- classic CSV with headers, split across 2 files:
+  - Spatial: points, ID, sensor_type, date
+  - Measurements: point_ID, time, value
+
 ### Long term monitoring of near surface soil temperature in the french Alps
 `https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/JOZ1NA `
 
@@ -114,7 +137,7 @@
 ### Replication Data for: "Phosphorus sorption capacity and availability along a toposequence of agricultural soils: distinct effects of soil type and decadal fertilizer applications"
 `https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/CUII08 `
 
-**Evaluation:** OK, much relevant information encoded in prose
+**Evaluation:** OK, much relevant information encoded in prose, no time as experimental
 
 **Contents:**
 - [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/CUII08#)
@@ -142,13 +165,13 @@
 **Structure:**
 - column for location (not given)
 - additional columns per ObsProp
-  - additional header row to indicate ObsProp groups
+  - additional header row to indicate ObsProp/Treatment groups
 - time in filename
 - some UoM as column (Rate unit)
 
 ### Replication Data for: “Phosphorus sorption and availability in an andosol after a decade of organic or mineral fertilizer applications: importance of pH and organic carbon modifications in soil as compared to phosphorus accumulation"
 `https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0` 
-**Evaluation:** 
+**Evaluation:** OK, too much in prose, no time as experimental
 
 **Contents:**
 - [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/L9SQVO&version=3.0#)
@@ -164,30 +187,45 @@
   - additional header row to indicate time offset from treatment
 
 
-### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/TU9DRY&version=1.1 
-**Evaluation:** 
+### Replication Data for: Does a decade of soil organic fertilization promote copper and zinc bioavailability to epi-endogeic earthworms?
+`https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/TU9DRY&version=1.1` 
+
+**Evaluation:** OK, too much in prose, no time as experimental
+
+**Contents:**
+- [Dataset](https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/TU9DRY&version=1.1#)
+  - readme with additional info on ObsProps (name, _procedure_, UoM) as prose, reference to "related paper" for details, incl. procedure
+  - 2nd header row further indicating type of data, Unclear what "WHAM" column groups refer to
+- [Metadata](https://dataverse.cirad.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.18167/DVN1/TU9DRY)
+  - Fairly complete
+
+**Structure:**
+- column for location (not given)
+- additional columns per ObsProp
+  - additional header row to indicate ObsProp/Treatment groups
+
+
+### Data for: Maize-cowpea intercropping as an ecological intensification option for low input systems in sub-humid Zimbabwe: productivity, biological N2-fixation and grain mineral content
+`https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/IJOA5J&version=2.1` 
+
+**Evaluation:** Poor, user left to guess what isn't micro-encoded in the column headers
 
 **Contents:**
 - Dataset
-- Metadata
+  - No info on columns
+  - complex as covers diverse treatments
+- [Metadata](https://dataverse.cirad.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.18167/DVN1/IJOA5J)
+  - Fairly complete
 
-### https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/IJOA5J&version=2.1 
-**Evaluation:** 
+**Structure:**
+- Several columns for FoI
+- Time as column, offset from treatment 
+- additional columns per ObsProp
 
-**Contents:**
-- Dataset
-- Metadata
+### Achievable agricultural soil carbon sequestration across Europe from country-­specific estimates: supplementary material
+`https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DPAL0I&version=1.0` 
 
-### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DPAL0I&version=1.0 
-**Evaluation:** 
-
-**Contents:**
-- Dataset
-- Metadata
+**Evaluation:** Not relevant, questionnaire on MS estimations (not values, just X if they do). A small table with national averages in the accompanying docx, but I'm not going there now!
 
 ### https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DPAL0I R
-**Evaluation:** 
-
-**Contents:**
-- Dataset
-- Metadata
+**Evaluation:** 404 Not Found
