@@ -14,6 +14,21 @@ Contents:
 
 # Measurements at multiple points (x,y are there), 1 date : 
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/QN22CM 
+Contents:
+- [Excel Data File](https://dataverse.cirad.fr/file.xhtml?fileId=27893&version=1.0#)
+  - readme tab contains all columns with description, UoM and methodology
+    - includes depth information for all locations
+    - Site location is not provided in readme, only name of site "Itatinga Experimental Station, University of São Paulo"
+    - issues with UoM as usually includes compound, should be shifted to ObsProp.
+      - Not UoM "mg C g-1 soil DW h-1", ObsProp "Glucose-induced respiration rate"
+      - Should be UoM "mg g-1 h-1", ObsProp "Glucose-induced respiration rate as C in soil DW"
+  - data file: fairly normal
+    - one column includes %, other just provide a fraction, though UoM same  
+- [Metadata file](https://dataverse.cirad.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.18167/DVN1/QN22CM)
+  - in addition to administrative metadata, quite a bit of descriptive content. 
+  - Includes keywords, partially even from AgroVoc.
+
+
 ## https://dataverse.cirad.fr/dataset.xhtml?persistentId=doi:10.18167/DVN1/PWM9WW 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/USNIMD 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/UCYSYW 
