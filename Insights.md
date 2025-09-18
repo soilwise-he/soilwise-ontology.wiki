@@ -4,7 +4,7 @@ Much citation of involved individuals
 ObsProp and Methodological information, if available, only encapsulated in prose descriptions
 
 ## Procedural Prose
-The dataverse.cirad.fr datasets tend to have an Excel tab "Read me", where the column headers of the data tabs is explained.
+The dataverse.cirad.fr `Replication Data for:` datasets tend to have an Excel tab "Read me", where the column headers of the data tabs is explained.
 The descriptions provided for each column tend to be composed of:
 - **Observable Property**
 - Procedure
