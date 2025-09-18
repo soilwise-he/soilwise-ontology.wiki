@@ -75,6 +75,26 @@ Evaluation: Poor, no spatial info, no procedural info
 
 # Measurements at multiple points and multiple times (will we have this situation in the Mission Soil projects ? I can investigate during MS week the 5-6 nevember) : 
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ 
+Long term monitoring of near surface soil temperature i
+
+Evaluation: Excellent!!! Only issue is that some bits are nested in further files, some in french
+
+- [data](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/TVAHUQ#)
+  - additional metadata file in data, includes valuable information, e.g. CRS
+    - links to further [metadata files](https://nextcloud.osug.fr/index.php/s/kKqTtPyRMXYQRS3), includes 
+      - measurement design
+      - information on the sensor model
+      - accuracy
+      - UoM is hidden, but there 
+  - file with spatial information of all locations (CRS described above)
+  - Data file clean, ID, Timestamp, Value
+    - 
+- [metadata](https://entrepot.recherche.data.gouv.fr/api/datasets/export?exporter=dataverse_json&persistentId=doi%3A10.57745/TVAHUQ)
+  - mostly administrative, but does include keywords, more than others
+
+
+
+
 ## https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/JOZ1NA 
 
 # Measurements with no spatial and temporal information (located in the article probably): 
