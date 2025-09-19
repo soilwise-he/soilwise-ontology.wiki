@@ -1,14 +1,14 @@
 ## Measurements at 1 point, 1 date : 
 
 ### Soil characteristics - Greece (eco2adapt)
-`https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN`
+[https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/QJNQVN)
 
-**Evaluation:** Poor, no spatial info, no procedural info
-
+**Evaluation:** Poor organization, no spatial info, no procedural info. 
+ 
 **Contents:**
 - [Excel Data File](https://entrepot.recherche.data.gouv.fr/file.xhtml?persistentId=doi:10.57745/0PRNR4&version=1.0)
   - No spatial information
-  - Depth info in Excel
+  - Depth info in Excel (upper_lower)
   - Contains conversion factors for specific properties
   - UoM as additional row under ObsProps
   - No procedural information
