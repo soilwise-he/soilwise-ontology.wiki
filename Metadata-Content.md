@@ -6,7 +6,8 @@ Where these concepts are stored is dependent on the file structure used for the 
 - Coordinate Reference System (CRS)
 - Coordinates pair (or geometry)
 - Accuracy (if available)
-- Depth (if available)
+- Depth of Sample (if available)
+- Depth of Layer/Horizon (if available)
 - Feature of interest (crop, land (site), profile, layer)
 
 ## Measurements
