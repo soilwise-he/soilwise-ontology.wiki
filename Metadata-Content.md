@@ -15,6 +15,7 @@ Where these concepts are stored is dependent on the file structure used for the 
 - Measurement Procedure (ideally with URI)
 - Unit of Measurement (UoM)
 - Sampling date
+- Measurement date
 
 # Goal
 Provide recommendations for structure for a few basic file types:
