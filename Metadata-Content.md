@@ -9,6 +9,7 @@ Where these concepts are stored is dependent on the file structure used for the 
 - Upper and lower Depth of Sample (if available)
 - Upper and lower Depth of Layer/Horizon (if available)
 - Feature of interest (crop, land (site), profile, layer)
+  - we'd need to create a codelist for such FoI types
 
 ## Measurements
 - Observed Property (ideally with URI)
