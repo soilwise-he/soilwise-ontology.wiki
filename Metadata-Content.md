@@ -18,6 +18,9 @@ Where these concepts are stored is dependent on the file structure used for the 
 - Sampling date
 - Measurement date
 
+## Data in individual fields
+- when multiple concepts are lumped (e.g. upper and lower horizon depth), please create a column for each concept, no micro-encodings
+
 # Goal
 Provide recommendations for structure for a few basic file types:
 - earth observation
